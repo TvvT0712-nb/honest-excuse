@@ -10,6 +10,10 @@ below is original to this entry.
 """
 import os
 
+
+def brief_rank(candidate):
+    return sum(candidate[1:]) + candidate[2]
+
 # (line, excuse, funny, honest, relatable, one_line) -- 0..10 each,
 # scored head-to-head against the brief before any line was picked.
 CANDIDATES = [
