@@ -36,7 +36,7 @@ CANDIDATES=[
 def score(c):
     return c[1]*3+c[2]*2+c[3]*3+c[4]+c[5]
 def brief_rank(c):
-    return score(c)
+    return score(c)+c[2]
 def pick():
     return max(CANDIDATES,key=score)[0]
 def write_entry(path="/output/entry.txt"):
